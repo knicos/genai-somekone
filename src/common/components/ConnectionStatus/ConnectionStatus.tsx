@@ -32,6 +32,7 @@ export default function ConnectionStatus({ position, visibility }: Props) {
                 api={PeerEnv.apiUrl}
                 appName={import.meta.env.DEV ? 'dev' : 'somekone'}
                 visibility={visibility}
+                noCheck
             />
         </div>
     ) : null;
